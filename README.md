@@ -60,6 +60,8 @@ uvx --with huami-token python xiaomi_login_debug.py -m xiaomi -e <XIAOMI-ID-ODER
 - [Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) von Piotr Machowski (MIT) – Vorlage für den 2FA-Ablauf
 - [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge)
 
+Die Skripte und diese README wurden mit Unterstützung von [Perplexity](https://www.perplexity.ai/) (KI-Assistent) erstellt und anschließend am eigenen Smart Band 8 Pro getestet.
+
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE).
